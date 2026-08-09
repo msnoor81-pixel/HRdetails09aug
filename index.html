@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HR App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <h1>HR Management</h1>
+        <p>Manage employees, add new records, and search your team.</p>
+      </div>
+      <div class="status-pill" id="summaryCount">0 employees</div>
+    </header>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Add Employee</h2>
+      </div>
+      <form id="employeeForm" class="form-grid">
+        <label>
+          Name
+          <input type="text" id="nameInput" placeholder="Jane Doe" required />
+        </label>
+        <label>
+          Role
+          <input type="text" id="roleInput" placeholder="Software Engineer" required />
+        </label>
+        <label>
+          Department
+          <input type="text" id="departmentInput" placeholder="Engineering" required />
+        </label>
+        <label>
+          Location
+          <input type="text" id="locationInput" placeholder="New York" required />
+        </label>
+        <label class="full-width">
+          Status
+          <select id="statusSelect">
+            <option value="Active">Active</option>
+            <option value="On Leave">On Leave</option>
+            <option value="Contract">Contract</option>
+          </select>
+        </label>
+        <button type="submit" class="primary-button full-width">Add Employee</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header space-between">
+        <h2>Employee Directory</h2>
+        <input type="search" id="searchInput" placeholder="Search by name, role, or department" />
+      </div>
+
+      <div id="employeeList" class="employee-list"></div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

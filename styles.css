@@ -1,0 +1,181 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f3f6fb;
+  color: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.app-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 2.5vw, 2.6rem);
+}
+
+.app-header p {
+  margin: 0;
+  color: #4b5563;
+}
+
+.status-pill {
+  background: linear-gradient(135deg, #4361ee, #4f46e5);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.panel {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  margin-bottom: 24px;
+}
+
+.panel-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.94rem;
+  color: #374151;
+}
+
+input,
+select {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 16px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  color: #111827;
+  background: #f8fafc;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+.primary-button {
+  background: #4338ca;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 14px 18px;
+  font-size: 1rem;
+  border-radius: 16px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.primary-button:hover {
+  background: #4f46e5;
+  transform: translateY(-1px);
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.employee-list {
+  display: grid;
+  gap: 16px;
+}
+
+.employee-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  padding: 18px;
+  border-radius: 20px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+
+.employee-meta {
+  display: grid;
+  gap: 10px;
+}
+
+.employee-meta h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.employee-meta p {
+  margin: 0;
+  color: #52525b;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.badge.Active {
+  background: rgba(34, 197, 94, 0.16);
+  color: #166534;
+}
+
+.badge['On Leave'] {
+  background: rgba(245, 158, 11, 0.16);
+  color: #92400e;
+}
+
+.badge.Contract {
+  background: rgba(59, 130, 246, 0.14);
+  color: #1d4ed8;
+}
+
+@media (max-width: 640px) {
+  .panel {
+    padding: 20px;
+  }
+}
